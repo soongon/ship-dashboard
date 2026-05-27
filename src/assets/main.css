@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: oklch(0.97 0.02 250);
+  --color-brand-200: oklch(0.88 0.08 250);
+  --color-brand-500: oklch(0.62 0.18 250);
+  --color-brand-600: oklch(0.55 0.20 250);
+  --color-brand-700: oklch(0.48 0.22 250);
+}
+
+html, body {
+  background-color: oklch(0.985 0.005 250);
+  color: oklch(0.25 0.02 250);
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Apple SD Gothic Neo',
+    'Noto Sans KR', sans-serif;
+}
